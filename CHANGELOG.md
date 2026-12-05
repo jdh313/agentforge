@@ -1,3 +1,9 @@
+## [2.0.1](https://github.com/jdh313/agentforge/compare/v2.0.0...v2.0.1) (2026-12-05)
+
+### Bug Fixes
+
+* **release:** disable release success comments ([2f5b051](https://github.com/jdh313/agentforge/commit/2f5b051e7b1aedbf3228295f7fbb4ef54f0fb363))
+
 # [2.0.0](https://github.com/jdh313/agentforge/compare/v1.3.0...v2.0.0) (2026-12-05)
 
 * feat(cli)!: group commands by artifact, marketplace, and Codex bundle ([31df7bf](https://github.com/jdh313/agentforge/commit/31df7bf623f9778d5f24db4705f82cc5de2ed3e4))
