@@ -1,3 +1,38 @@
+# [2.0.0](https://github.com/jdh313/agentforge/compare/v1.3.0...v2.0.0) (2026-12-05)
+
+* feat(cli)!: group commands by artifact, marketplace, and Codex bundle ([31df7bf](https://github.com/jdh313/agentforge/commit/31df7bf623f9778d5f24db4705f82cc5de2ed3e4))
+* feat(cli)!: rename codex-bundle commands to codex agents ([897dec1](https://github.com/jdh313/agentforge/commit/897dec1c8bf0d4530360815f1c438c0925b29788))
+
+### Bug Fixes
+
+* **codex:** close short-description review gaps ([59f11bc](https://github.com/jdh313/agentforge/commit/59f11bcfd0052744e52fd8d65bb48b131f9dc102))
+* **codex:** narrow hook matcher tool check to tool events ([1efccfb](https://github.com/jdh313/agentforge/commit/1efccfbbd032501a8631ed0b3977f17e8ce6f175))
+* **pi:** close [#139](https://github.com/jdh313/agentforge/issues/139) review findings ([08fef4f](https://github.com/jdh313/agentforge/commit/08fef4f0465c594f03a4dc8fa86a54c37adfce18))
+* **pi:** close [#140](https://github.com/jdh313/agentforge/issues/140) review findings ([5532381](https://github.com/jdh313/agentforge/commit/5532381af0c52715f66aa21fea66bed312d06f87))
+* **pi:** match getAgentDir for empty and tilde PI_CODING_AGENT_DIR ([54848d2](https://github.com/jdh313/agentforge/commit/54848d2568916faf37942a5a96ebb5c5f8737ee3))
+* **pi:** report that max_turns is a default the caller can replace ([492f1e5](https://github.com/jdh313/agentforge/commit/492f1e58ed68417f3087bfa0b43589a6b6d8dae2)), closes [#141](https://github.com/jdh313/agentforge/issues/141)
+* **pi:** tighten acceptance verdicts and cleanup ([64af60a](https://github.com/jdh313/agentforge/commit/64af60ac40426071a64e2c30a4d7af31ef610e6b))
+
+### Features
+
+* **claude:** compile package agents through the leaf agent projection ([5c9ce1c](https://github.com/jdh313/agentforge/commit/5c9ce1ce48396e33f0f8786294af61b34483ccae))
+* **codex:** author sandbox-mode and approval-policy on Codex agent roles ([ff66b68](https://github.com/jdh313/agentforge/commit/ff66b688c1d65722ab07a177f832306fb3ce37f9))
+* **codex:** report hook matchers naming tools Codex does not expose ([9c27c63](https://github.com/jdh313/agentforge/commit/9c27c63dc0dc7668b09e793aeedfee749423e7a1))
+* **codex:** translate agent reasoning-summary and verbosity to role TOML ([4a3f341](https://github.com/jdh313/agentforge/commit/4a3f3410ba963c2b69c4d795cd48230a452c94e0)), closes [#137](https://github.com/jdh313/agentforge/issues/137)
+* **codex:** translate short-description to openai.yaml interface.short_description ([6525d36](https://github.com/jdh313/agentforge/commit/6525d36ab46222e5010770e975d9c710c97db190))
+* **codex:** warn when role sandbox or approval policy is set ([5fbc266](https://github.com/jdh313/agentforge/commit/5fbc2667dbdf7f868b19e390bbba57645b4301ca))
+* **pi:** compile and check native extension packages ([8f41a88](https://github.com/jdh313/agentforge/commit/8f41a8814863a3d1250ef2618eb98496fffe7aab))
+* **pi:** install and check-install leaf agents at user and project scope ([102145c](https://github.com/jdh313/agentforge/commit/102145c79995bfdaf0948cff0be36ec5d6607634))
+* **pi:** render leaf agents to pi-subagents Markdown ([aec50d5](https://github.com/jdh313/agentforge/commit/aec50d5a19bd1220bceebd84bb79ef4a7c85dca1)), closes [#140](https://github.com/jdh313/agentforge/issues/140)
+* **pi:** support adjacent package definitions and drop unenforced tool metadata ([2de24c9](https://github.com/jdh313/agentforge/commit/2de24c918e337c5218af4d757c0b125186bddc65))
+
+### BREAKING CHANGES
+
+* All former top-level commands are removed without aliases.
+  Update CLI invocations and regenerate compiled marketplace wrappers and hooks.
+* codex-bundle is removed without an alias. Use codex agents
+  and regenerate compiled marketplace wrappers and check hooks.
+
 # 2.1.0 — local version bump (2026-10-12)
 
 Version bumped locally at the user's request. No release tag or publication has
